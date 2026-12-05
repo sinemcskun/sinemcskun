@@ -25,10 +25,14 @@ I'm a software engineer based in Ankara, Turkey, focusing on IoT and firmware se
 
 ## Tech Stack
 
-**Languages:** C, C++, Python, C#, JavaScript, TypeScript, Bash, 8086 Assembly
+**Languages:** C, C++, Python, C#, JavaScript, TypeScript, Bash, 8086 Assembly, RISC-V Assembly
+
 **Frameworks:** Qt, .NET, Django, Flask, Next.js, scikit-learn
+
 **Systems & Data:** Linux, Docker, Raspberry Pi, PostgreSQL, MySQL, SQLite, Git
+
 **Security & RE:** Ghidra, IDA, binwalk, QEMU, Wireshark, Burp Suite, Suricata, Cowrie, Sysmon
+
 **HPC & Simulation:** gem5, MPI, OpenMP
 
 ## Selected Projects
@@ -45,9 +49,3 @@ Classified 7,975 NVD firmware CVEs into 10 CWE-derived classes; SecBERT achieved
 **Parallel Knowledge Graph Processing Engine**
 Hybrid MPI/OpenMP engine over a CSR graph with parallel BFS, distributed partitioning and SIMD-accelerated JSON ingestion (simdjson).
 
-## GitHub Stats
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sinemcskun&show_icons=true&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sinemcskun&layout=compact&hide_border=true" />
-</p>
